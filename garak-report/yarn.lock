@@ -5486,10 +5486,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinypool@npm:^1.1.1":
+"tinypool@https://patch.socket.dev/patch/npm/tinypool/1.1.1/9bd7e589-429f-407c-8183-386342d31789/fa995b53-35a6-4156-9bd7-31b56636ac9f/tinypool-1.1.1.tgz":
   version: 1.1.1
-  resolution: "tinypool@npm:1.1.1"
-  checksum: 10c0/bf26727d01443061b04fa863f571016950888ea994ba0cd8cba3a1c51e2458d84574341ab8dbc3664f1c3ab20885c8cf9ff1cc4b18201f04c2cde7d317fff69b
+  resolution: "tinypool@https://patch.socket.dev/patch/npm/tinypool/1.1.1/9bd7e589-429f-407c-8183-386342d31789/fa995b53-35a6-4156-9bd7-31b56636ac9f/tinypool-1.1.1.tgz"
+  checksum: 10c0/80851b1381c2bb09c64614b453aeb180f2571fb4ab94f7545f26dfa8e084599ff596e2e78103521299a4d2c4b98233cb1734de1b790bfb8e4e2c0788a44cc268
   languageName: node
   linkType: hard
 
